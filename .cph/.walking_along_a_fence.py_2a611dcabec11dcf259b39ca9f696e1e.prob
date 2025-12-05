@@ -1,0 +1,1 @@
+{"name":"Local: walking_along_a_fence","url":"/Users/ishu/comps/usaco/walking_along_a_fence.py","tests":[{"id":1725573501448,"input":"5 4\n0 0\n2 0\n2 2\n0 2\n0 0 0 2\n0 2 1 0\n2 1 0 2\n1 0 1 2\n1 2 1 0","output":"2\n3\n3\n4\n4"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/walking_along_a_fence.py","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: milk_factory","url":"/Users/ishu/comps/usaco/milk_factory.py","tests":[{"id":1724689212009,"input":"3\n1 2\n3 2","output":"2"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/milk_factory.py","group":"local","local":true}

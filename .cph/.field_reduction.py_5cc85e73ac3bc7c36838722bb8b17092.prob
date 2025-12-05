@@ -1,0 +1,1 @@
+{"name":"Local: field_reduction","url":"/Users/ishu/comps/usaco/field_reduction.py","tests":[{"id":1725303252999,"input":"4\n2 4\n1 1\n5 2\n17 25","output":"12"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/field_reduction.py","group":"local","local":true}

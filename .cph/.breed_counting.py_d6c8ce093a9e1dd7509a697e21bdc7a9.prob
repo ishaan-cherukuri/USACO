@@ -1,0 +1,1 @@
+{"name":"Local: breed_counting","url":"/Users/ishu/comps/usaco/breed_counting.py","tests":[{"id":1731774688489,"input":"6 3\n2\n1\n1\n3\n2\n1\n1 6\n3 3\n2 4","output":"3 2 1\n1 0 0\n2 0 1"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/breed_counting.py","group":"local","local":true}

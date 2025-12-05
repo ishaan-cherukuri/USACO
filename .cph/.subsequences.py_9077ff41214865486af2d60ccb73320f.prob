@@ -1,0 +1,1 @@
+{"name":"Local: subsequences","url":"/Users/ishu/comps/usaco/subsequences.py","tests":[{"id":1738258160676,"input":"7\n3\n5\n1\n6\n2\n14\n10","output":"5"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/subsequences.py","group":"local","local":true}

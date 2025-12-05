@@ -1,0 +1,1 @@
+{"name":"Local: comfortable_cows","url":"/Users/ishu/comps/usaco/comfortable_cows.py","tests":[{"id":1724331379696,"input":"8\n0 1\n1 0\n1 1\n1 2\n2 1\n2 2\n3 1\n3 2","output":"0\n0\n0\n1\n0\n0\n1\n2"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/comfortable_cows.py","group":"local","local":true}

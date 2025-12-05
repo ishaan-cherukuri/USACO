@@ -1,0 +1,1 @@
+{"name":"Local: where_am_i","url":"/Users/ishu/comps/usaco/where_am_i.py","tests":[{"id":1720828500791,"input":"7\nABCDABC","output":"4"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/where_am_i.py","group":"local","local":true}

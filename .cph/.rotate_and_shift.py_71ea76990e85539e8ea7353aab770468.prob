@@ -1,0 +1,1 @@
+{"name":"Local: rotate_and_shift","url":"/Users/ishu/comps/usaco/rotate_and_shift.py","tests":[{"id":1726520638159,"input":"100000 3 100000\n0 2 3 4 15 14 16","output":"1 2 3 4 0"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/rotate_and_shift.py","group":"local","local":true}

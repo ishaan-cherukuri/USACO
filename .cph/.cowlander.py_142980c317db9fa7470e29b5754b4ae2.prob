@@ -1,0 +1,1 @@
+{"name":"Local: cowlander","url":"/Users/ishu/comps/usaco/cowlander.py","tests":[{"id":1729961939069,"input":"12\n31 28 31 30 31 30 31 31 30 31 30 31","output":"28"},{"id":1729961948219,"input":"4\n31 35 28 29","output":"23"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/cowlander.py","group":"local","local":true}

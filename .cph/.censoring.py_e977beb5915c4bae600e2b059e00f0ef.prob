@@ -1,0 +1,1 @@
+{"name":"Local: censoring","url":"/Users/ishu/comps/usaco/censoring.py","tests":[{"id":1733755129672,"input":"whatthefun\nmoo","output":"whatthefun"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/censoring.py","group":"local","local":true}

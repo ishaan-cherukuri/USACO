@@ -1,0 +1,1 @@
+{"name":"Local: lonely_photo","url":"/Users/ishu/comps/usaco/lonely_photo.py","tests":[{"id":1722614479374,"input":"5\nGHGHG","output":"3"},{"id":1722700080275,"input":"7\nGHHHGGH","output":"6"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/lonely_photo.py","group":"local","local":true}

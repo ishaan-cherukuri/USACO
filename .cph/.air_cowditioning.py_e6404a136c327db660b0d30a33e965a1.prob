@@ -1,0 +1,1 @@
+{"name":"Local: air_cowditioning","url":"/Users/ishu/comps/usaco/air_cowditioning.py","tests":[{"id":1733183500019,"input":"5\n1 5 3 3 4\n1 2 2 2 1","output":"5"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/air_cowditioning.py","group":"local","local":true}

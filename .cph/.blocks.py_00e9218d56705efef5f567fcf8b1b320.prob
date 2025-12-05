@@ -1,0 +1,1 @@
+{"name":"Local: blocks","url":"/Users/ishu/comps/usaco/blocks.py","tests":[{"id":1721148871456,"input":"6\nMOOOOO\nOOOOOO\nABCDEF\nUVWXYZ\nCOW\nMOO\nZOO\nMOVE\nCODE\nFARM","output":"YES\nNO\nYES\nYES\nNO\nNO"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/blocks.py","group":"local","local":true}

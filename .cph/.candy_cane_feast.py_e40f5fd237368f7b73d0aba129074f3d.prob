@@ -1,0 +1,1 @@
+{"name":"Local: candy_cane_feast","url":"/Users/ishu/comps/usaco/candy_cane_feast.py","tests":[{"id":1724423336026,"input":"3 2\n3 2 5\n6 1","output":"7\n2\n7"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/candy_cane_feast.py","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: word_processor","url":"/Users/ishu/comps/usaco/word_processor.py","tests":[{"id":1720795950862,"input":"10 7\nhello my name is Bessie and this is my essay","output":"hello my\nname is\nBessie\nand this\nis my\nessay"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/word_processor.py","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: herdle","url":"/Users/ishu/comps/usaco/herdle.py","tests":[{"id":1721240088285,"input":"COW\nSAY\nMOO\nWIN\nTHE\nIOI","output":"1\n1"},{"id":1721240099106,"input":"AAA\nBBB\nCCC\nAYY\nAAA\nZZZ","output":"1\n2"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/herdle.py","group":"local","local":true}

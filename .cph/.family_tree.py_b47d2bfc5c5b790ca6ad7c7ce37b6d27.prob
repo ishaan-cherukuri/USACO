@@ -1,0 +1,1 @@
+{"name":"Local: family_tree","url":"/Users/ishu/comps/usaco/family_tree.py","tests":[{"id":1733234638828,"input":"7 AA BB\nMOTHER AA\nGGMOTHER BB\nMOTHER SISTER\nGMOTHER MOTHER\nGMOTHER AUNT\nAUNT COUSIN\nGGMOTHER GMOTHER","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/family_tree.py","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: photoshoot","url":"/Users/ishu/comps/usaco/photoshoot.py","tests":[{"id":1721405624118,"input":"5\n4 6 7 6","output":"3 1 5 2 4"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/photoshoot.py","group":"local","local":true}

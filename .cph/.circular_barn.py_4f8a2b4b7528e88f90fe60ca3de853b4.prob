@@ -1,0 +1,1 @@
+{"name":"Local: circular_barn","url":"/Users/ishu/comps/usaco/circular_barn.py","tests":[{"id":1722353090003,"input":"5\n4\n7\n8\n6\n4","output":"48"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/circular_barn.py","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: alchemy","url":"/Users/ishu/comps/usaco/alchemy.py","tests":[{"id":1725225666149,"input":"5\n2 0 0 1 0\n3\n5 2 3 4\n2 1 1\n3 1 2","output":"1"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/alchemy.py","group":"local","local":true}

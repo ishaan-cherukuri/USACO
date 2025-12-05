@@ -1,0 +1,1 @@
+{"name":"Local: bovine_geonomics","url":"/Users/ishu/comps/usaco/bovine_geonomics.py","tests":[{"id":1722264648979,"input":"3 8\nAATCCCAT\nGATTGCAA\nGGTCGCAA\nACTCCCAG\nACTCGCAT\nACTTCCAT","output":"1"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/bovine_geonomics.py","group":"local","local":true}

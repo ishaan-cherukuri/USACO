@@ -1,0 +1,1 @@
+{"name":"Local: watching_mooloo","url":"/Users/ishu/comps/usaco/watching_mooloo.py","tests":[{"id":1721137578690,"input":"2 4\n7 9","output":"7"},{"id":1721137677093,"input":"2 3\n1 10","output":"8"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/watching_mooloo.py","group":"local","local":true}

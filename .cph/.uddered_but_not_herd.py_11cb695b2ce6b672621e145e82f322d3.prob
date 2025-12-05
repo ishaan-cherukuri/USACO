@@ -1,0 +1,1 @@
+{"name":"Local: uddered_but_not_herd","url":"/Users/ishu/comps/usaco/uddered_but_not_herd.py","tests":[{"id":1721305715514,"input":"abcdefghijklmnopqrstuvwxyz\nmood","output":"3"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/uddered_but_not_herd.py","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: cowntact_tracing2","url":"/Users/ishu/comps/usaco/cowntact_tracing2.py","tests":[{"id":1725228181380,"input":"5\n110011","output":"1"},{"id":1725228375576,"input":"6\n011101","output":"4"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/cowntact_tracing2.py","group":"local","local":true}

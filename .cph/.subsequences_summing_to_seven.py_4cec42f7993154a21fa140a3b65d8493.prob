@@ -1,0 +1,1 @@
+{"name":"Local: subsequences_summing_to_seven","url":"/Users/ishu/comps/usaco/subsequences_summing_to_seven.py","tests":[{"id":1729712496117,"input":"7\n3\n5\n1\n6\n2\n14\n10","output":"5"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/subsequences_summing_to_seven.py","group":"local","local":true}

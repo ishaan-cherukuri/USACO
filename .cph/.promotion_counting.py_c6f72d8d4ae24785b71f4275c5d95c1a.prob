@@ -1,0 +1,1 @@
+{"name":"Local: promotion_counting","url":"/Users/ishu/comps/usaco/promotion_counting.py","tests":[{"id":1721404788113,"input":"1 2\n1 1\n1 1\n1 2","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/ishu/comps/usaco/promotion_counting.py","group":"local","local":true}
